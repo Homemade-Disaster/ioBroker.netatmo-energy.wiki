@@ -2,6 +2,8 @@
 
 ![Logo](https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/admin/netatmo-energy.png)
 
+Get and set data using Netatmo-Energy API. This adapter uses the fetch command to execute http requests to Netatmo Energy API. The official documentation of this API: https://dev.netatmo.com/apidocumentation/energy.
+
 ## Reqirements
 * admin => 3 
 * nodejs >= 10
@@ -73,46 +75,64 @@ For each service you can setup following options:
 * wait before sending
   * delay time in seconds before sending the notification using the selected notification type
 
-## Reqirements & configuration
+## Supported API requests
+The adapter supports all existing API requests from the netatmo energy API. Some of them will be called automatically during the adapter process. Some of them are only supported to execute it manually. If you use the request manually you can define optional parameters. These are placed in the request folder of each available API request.
+ 
+### Get API Requests
+* homesdata
+  * Get the whole structure of your Netatmo energy environment and create the objects in the root directory of the adapter. The request will be executed by using the parameter NAPlug. 
 
+* homestatus
+  * Get the status and the technical informations of your valves assigned in your rooms. These informations will be placed in the assigned room during this process.
 
-## netatmo-energy adapter for ioBroker
-Get and set data using Netatmo-Energy API. This adapter uses the fetch command to execute http requests to Netatmo Energy API. The official documentation of this API: https://dev.netatmo.com/apidocumentation/energy.
+* getroommeasure
+  * Retrieve data history of a room. The response of this request will be stored in the "response" field.
 
-It also creates a device called "energyAPP" including channels "APIRequests", "trigger".
+* getmeasure
+  * Retrieve boiler historical data. The response of this request will be stored in the "response" field.
 
-### API Requests
-* homesdata             ... get the whole structure of your Netatmo energy environment (using NAPlug-Parameter as default).You can set specific parameters.
-* homestatus            ... get the status and the technical informations of your valves assigned in your rooms. If you want to get informations of a specific device type you can choose specific parameters.
-* getroommeasure        ... Retrieve data history of a room. The response of this request will be stored in the response field.
-* getmeasure            ... Retrieve boiler historycal data. The response of this request will be stored in the response field.
-* setthermmode_schedule ... set the mode of your Netatmo Energy to schedule (default).  
-* setthermmode_hq       ... set the mode of your Netatmo Energy to hq (freeze mode)
-* setthermmode_away     ... set the mode of your Netatmo Energy to away (from home)
-* switchhomeschedule    ... set the schedule mode of all available schedule types. All possible combinations of the API request an its parameters are listed in channel switchhomeschedule as separate API requests.
-* synchomeschedule      ... set the thermostat schedule of a home. To edit a particular schedule, you need to enter the schedule_id, if you don't specify one, the modification will be applied to the current schedule. Please specify the necessary parameters and send the request using synchomeschedule.
+### Set API Requests
+* setroomthermpoint
+  * Sets the temperature of the desired room. This request will be executed automatically (depending on adapter settings), or it will be executed by using the "trigger" option (see below).
+
+* setthermmode
+  * setthermmode_schedule
+    * Set the mode of your Netatmo Energy to schedule (default mode in netatmo cloud).  
+  * setthermmode_hq
+    * Set the mode of your Netatmo Energy to hq (freeze mode)
+  * setthermmode_away
+    * Set the mode of your Netatmo Energy to away (away from home)
+
+* switchhomeschedule
+  * Set the schedule mode of all available schedule types. All possible combinations of the API request an its parameters are listed in channel switchhomeschedule as separate API requests. The possible setting are depending of your netatmo cloud settings.
+
+* synchomeschedule
+  * Set the thermostat schedule of a home. To edit a particular schedule, you need to enter the schedule_id, if you don't specify one, the modification will be applied to the current schedule. Please specify the necessary parameters and send the request using synchomeschedule.
 
 If a API request need Parameters you can find these in the channel "parameters" in the corresponding API request channel.
 
 ### Trigger
-* applychanges          ... transfer all manually changes of your valves to Netatmo Energy
-* refresh_structure     ... create request homesdata and homestatus in sequenz
-
-### Update requests
-* setroomthermpoint     ... depending of the "setting" channel it sets the temperature of each room (immediately or by using the trigger "applychanges")
+* applychanges
+  * Transfer all manual changes of your valves to Netatmo Energy
+    * Therefore you have to set the "SetTemp" datapoint and in the adapter configuration you have to disable the option "apply temperature immediately"
+* refresh_structure
+  * Create request homesdata and homestatus in sequence to refresh he whole netatmo homes structure
 
 ### Status
-* running               ... here you can see if API Requests are running right now
+* running
+  * Here you can see if a API Requests is running at the moment. You can use this information to trigger foreign processes.
 
 ### Request structure
 <img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/EnergyAPP_measure.png" alt="settingsLogin" width="80%"/><img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/EnergyAPP.png" alt="settingsLogin" width="80%"/>
 
-## Build structure
+## Adapter functionality
+
+### General function
 If you start the adapter it will be generating the actual "homes"-environment of your Netatmo Energy APP.
 It will automatically built up the whole homes-structure, and also the actual status of your valves.
-Depending an the adapter settings it will refresh theses data after sending an API setthermmode request or an API setroomthermpoint request.
+Depending on the adapter settings it will refresh theses data after sending an API setthermmode request or an API setroomthermpoint request.
 
-## Notifications
+### Notifications
 If you have activated a notification service in the adapter configuration you get specific messages using a notification service.
 Following services are available.
 
@@ -123,6 +143,8 @@ Please insert the necessary informations to connect to the service you choose.
 <img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/notification_en.png" alt="settingsAPI" width="70%"/>
 
 ## Widget
-Widget for VIS to show a complete valve. You have only to define the "SetTemp" - datapoint. The widget will get all other informations dynamically out of the "rooms"-structure.
+Widget for VIS to show a complete valve. You have only to define the "SetTemp" - datapoint. The widget will get all other informations dynamically out of the "rooms"-structure. You also get warnings as icons (signals).
 
 <img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/valve_widget_en.png" alt="settingsAPI" width="250px"/>
+
+### 
