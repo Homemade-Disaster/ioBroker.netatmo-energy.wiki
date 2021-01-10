@@ -45,7 +45,39 @@ For each of these options you can define:
 * User defined description
 * Text behind each line (default = °C)
 * textcolor (default = white)
+* fontname
+* fontsize
  
 ### Logo & API
+* Update API
+  * define the applychanges trigger into this field. It will be automatically filled if you setup the main datapoint (SetTemp) - see above
+  * executed manually by pressing the logo
+* Logo
+  * Change the default Logo to your own
+  * If you set the "Update API" the Logo gets a button design to execute the API request
+* Position and size of the logo
+* Option to show or hide the logo
+* Refresh structure
+  * define the "refresh_structure" trigger into this field. It will be automatically filled if you setup the main datapoint (SetTemp) - see above
+  * executed manually by pressing the refresh icon
+* refresh
+  * Change the default icon to your own
+  * If you set the "Refresh structure" the icon gets a button design to execute the API request
+* Position and size of the refresh icon
+* Option to show or hide the refresh icon
 
 ### Warnings
+Possible warnings are:
+* reachable
+  * shows the default or custom defined icon with the defined size on the defined position if the room is NOT reachable 
+* anticipating
+  * shows the default or custom defined icon with the defined size on the defined position if the room is in the anticipating mode
+* window open
+  * shows the default or custom defined icon with the defined size on the defined position if the window is open
+* active now
+  * shows the default or custom defined icon with the defined size on the defined position if an API request is in process
+
+You can disable following options:
+* reachable
+* anticipating
+* window open
