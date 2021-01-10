@@ -5,9 +5,7 @@
   * Create your own APP by clicking your account (top left), and press button "Create"
   * Fill out the form with your data
 After you save the form you will get the necessary connection informations except your home-id. 
-The home-id can be shown by creating a sample API request (homesdata) at the API homepage from Netatmo (https://dev.netatmo.com/apidocumentation/energy).
-
-Go to this homepage and:
+The home-id can be shown by creating a sample API request (homesdata) at the API homepage from Netatmo (https://dev.netatmo.com/apidocumentation/energy). On this homepage execute the sample request homesdata.
 
 ## Execute sample request 
 * Select "GET homesdata" 
