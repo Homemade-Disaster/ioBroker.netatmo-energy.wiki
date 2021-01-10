@@ -1,4 +1,3 @@
-## Configuration
 Open the adapter configuration screen 
 ### Login information
 * home-id (got from example homesdata request - see above)
