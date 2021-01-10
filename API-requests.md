@@ -32,7 +32,7 @@ The adapter supports all existing API requests from the netatmo energy API. Some
 * synchomeschedule
   * Set the thermostat schedule of a home. To edit a particular schedule, you need to enter the schedule_id, if you don't specify one, the modification will be applied to the current schedule. Please specify the necessary parameters and send the request using synchomeschedule.
 
-If a API request need Parameters you can find these in the channel "parameters" in the corresponding API request channel.
+If an API request need Parameters you can find these in the channel "parameters" in the corresponding API request channel.
 
 ### Trigger
 * applychanges
