@@ -1,2 +1,2 @@
 ![Logo](https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/admin/netatmo-energy.png)
-** Home|Home
+** [Home][homepage]
