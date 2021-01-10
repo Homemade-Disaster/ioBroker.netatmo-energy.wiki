@@ -3,8 +3,20 @@ Widget for VIS to show a complete valve. You have only to define the "SetTemp" -
 
 <img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/valve_widget_en.png" alt="settingsAPI" width="250px"/>
 
+### Common
+* SetTemp datapoint
+  * SetTemp datapoint in the ioBroker objects. It is placed in the channel "settings" in each room of the homes structure
+* Position of the title 
+* Roomname
+  * The default title is the name of the room out of the structure. You can type in a custom defined title. If you want you can use the parameter &room to include the default name in your description.
+* textcolor
+* fontname
+* fontsize
+ 
 ### Design
-Change color and the corner design of the widget sections.
+Possible settings are:
+* color of the top and bottom section of the widget
+* corner radius of each widget corner
 
 ### Temperature controller
 Customize following options of the implemented slider:
@@ -22,10 +34,18 @@ Customize following options of the implemented slider:
 * Position and size of the slider
   * Place the slider where you want
 
-
-* 
 ### Show temperatures
-
+* Customize the temperature information block for the widget. Available informations are:
+  * Target temperature
+  * Actual temperature
+  * Valve temperature
+For each of these options you can define:
+* Line number
+  * Position of the information in the block. If it is empty the information is hidden.
+* User defined description
+* Text behind each line (default = °C)
+* textcolor (default = white)
+ 
 ### Logo & API
 
 ### Warnings
