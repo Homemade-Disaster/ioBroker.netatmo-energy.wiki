@@ -1,1 +1,1 @@
-(C) 2021 by ioKlausi
+(C) 2021 by ioKlausi (MIT)
