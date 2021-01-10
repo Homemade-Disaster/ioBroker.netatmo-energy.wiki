@@ -4,7 +4,7 @@
 ### Connectivity & settings
   * [Netatmo-Energy account](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/wiki/Create-Netatmo-Account)
   * [Adapter configuration](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/wiki/Configuration)
-## Cloud connectivity
+### Cloud connectivity
 * [API Requests](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/wiki/API-requests)
 ## Visualization
 * [Widget](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/wiki/Widget)
