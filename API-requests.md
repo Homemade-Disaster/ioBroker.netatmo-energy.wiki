@@ -1,7 +1,7 @@
 ## Supported API requests
 The adapter supports all existing API requests from the netatmo energy API. Some of them will be called automatically during the adapter process. Some of them are only supported to execute it manually. If you use the request manually you can define optional parameters. These are placed in the request folder of each available API request.
  
-### Get API Requests
+### GET-API Requests
 * homesdata
   * Get the whole structure of your Netatmo energy environment and create the objects in the root directory of the adapter. The request will be executed by using the parameter NAPlug. 
 
@@ -14,13 +14,13 @@ The adapter supports all existing API requests from the netatmo energy API. Some
 * getmeasure
   * Retrieve boiler historical data. The response of this request will be stored in the "response" field.
 
-### Set API Requests
+### SET-API Requests
 * setroomthermpoint
-  * Sets the temperature of the desired room. This request will be executed automatically (depending on adapter settings), or it will be executed by using the "trigger" option (see below).
+  * Sets the temperature of the desired room. This request will be executed automatically (depending on adapter settings), or it will be executed by using the "trigger" option (see below)
 
 * setthermmode
   * setthermmode_schedule
-    * Set the mode of your Netatmo Energy to schedule (default mode in netatmo cloud).  
+    * Set the mode of your Netatmo Energy to schedule (default mode in netatmo cloud)
   * setthermmode_hq
     * Set the mode of your Netatmo Energy to hq (freeze mode)
   * setthermmode_away
