@@ -1,6 +1,6 @@
 Open the adapter configuration screen 
 ### Login information
-* home-id (got from example homesdata request - see above)
+* home-id (got from example homesdata request - see "Execute sample request")
 * Insert the necessary data from your Netatmo-Energy-APP
   * client-id 
   * client-secret-id
@@ -11,6 +11,7 @@ Open the adapter configuration screen
 <img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/settings_login_en.png" alt="settingsLogin" width="70%"/>
 
 ### API Settings
+Choose optional features if you need.
 * apply temperature immediately
   * send API request after changing "SetTemp" object in the room-structure
 * read API states immediately
