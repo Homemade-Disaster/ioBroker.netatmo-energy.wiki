@@ -1,6 +1,6 @@
 ![Logo](https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/admin/netatmo-energy.png) 
 ## Adapter functionality
-* [Netatmo-Energy adapter](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/wiki)  
+* [Netatmo-Energy for ioBroker](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/wiki)  
 ### Connectivity & settings
   * [Netatmo-Energy account](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/wiki/Create-Netatmo-Account)
   * [Adapter configuration](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/wiki/Configuration)
