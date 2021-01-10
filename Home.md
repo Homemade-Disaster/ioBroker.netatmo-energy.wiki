@@ -14,8 +14,8 @@ Depending on the adapter settings it will refresh theses data after sending an A
 * nodejs >= 10
 * Netatmo-Account
 * Netatmo hardware
-  * Smart thermostat
-  * Radiator valves
+  * smart thermostat
+  * radiator valves
 
 ## Installation
 Change directory on your system to /opt/iobroker ind install the adapter using npm
