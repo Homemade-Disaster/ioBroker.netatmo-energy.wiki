@@ -31,7 +31,7 @@ Following services are available.
 * E-mail
 * Pushover
 * WhatsApp
-<img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/notification_types_en.png" alt="settingsAPI" width="50%"/>
+<img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/notification_types_en.png" alt="settingsAPI" width="30%"/>
 
 Insert the necessary contact information for the chosen notification service.
 For each service you can setup following options:
