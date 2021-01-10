@@ -1,7 +1,7 @@
 Open the adapter configuration screen 
 ### Login information
 * home-id (got from example homesdata request - see above)
-* Insert the necessary data from your APP
+* Insert the necessary data from your Netatmo-Energy-APP
   * client-id 
   * client-secret-id
   * username
