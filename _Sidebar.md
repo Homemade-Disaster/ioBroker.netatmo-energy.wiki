@@ -1,5 +1,5 @@
 * netatmo-energy
-** mainpage|Accueil
+** Home|netatmo-energy adapter
 ** Special:RecentChanges|Recent changes
 * new heading
 ** portal-url|Forums
