@@ -7,7 +7,8 @@
 After you save the form you will get the necessary connection informations except your home-id. The home-id can be shown by creating a sample API request (homesdata) at the API homepage from Netatmo (https://dev.netatmo.com/apidocumentation/energy).
 Go to this homepage and:
 
-## Select "GET homesdata" 
+## Execute sample request 
+* Select "GET homesdata" 
   * Choose "Try it out" 
   * Press button "EXECUTE / HOMESDATA"
 `you will get a response including your home id which is necessary for the adapter configuration`
