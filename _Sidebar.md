@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/admin/netatmo-energy.png) 
+![Logo](https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/admin/netatmo-energy.png) **Netatmo-Energy**
 ## Adapter functionality
 * [Netatmo-Energy for ioBroker](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/wiki)  
 ### Configuration
