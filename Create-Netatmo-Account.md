@@ -1,4 +1,4 @@
-# Create Netatmo Account
+# Create Netatmo account
 
 * Create your own account at https://auth.netatmo.com/de-de/access/signup
   * Login in site https://dev.netatmo.com/apidocumentation/energy
