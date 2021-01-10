@@ -1,0 +1,13 @@
+# Create Netatmo Account
+
+## Create your own account at https://auth.netatmo.com/de-de/access/signup
+* Login in site https://dev.netatmo.com/apidocumentation/energy
+* Create your own APP by clicking your account (top left), and press button "Create"
+* Fill out the form with your data
+After you save the form you will get the necessary connection informations except your home-id. The home-id can be shown by creating a sample API request (homesdata) at the API homepage from Netatmo (https://dev.netatmo.com/apidocumentation/energy).
+Go to this homepage and:
+
+## Select "GET homesdata" 
+  * Choose "Try it out" 
+  * Press button "EXECUTE / HOMESDATA"
+`you will get a response including your home id which is necessary for the adapter configuration`
