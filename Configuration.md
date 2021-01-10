@@ -22,13 +22,20 @@ Open the adapter configuration screen
 <img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/settings_api_en.png" alt="settingsAPI" width="70%"/>
  
 ### Notifications
-As an option you can activate the notification assistant. Therefore you have to activate the option "Enable / disable notifications" in the "Logon information" menu and do the setup for the notification service in the menu "notifications". You can get informations, warnings and errors. Therefore it is possible to setup different notification types:
+As an option you can activate the notification assistant. Therefore you have to activate the option "Enable / disable notifications" in the "Logon information" menu and do the setup for the notification service in the menu "notifications". You can get informations, warnings and errors.
+
+<img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/notification_en.png" alt="settingsAPI" width="70%"/>
+
+Following services are available.
 * Telegram
 * E-mail
 * Pushover
 * WhatsApp
+<img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/notification_types_en.png" alt="settingsAPI" width="50%"/>
+
 Insert the necessary contact information for the chosen notification service.
 For each service you can setup following options:
+
 * Notification style
   * Short notifications
     - get only short informations out of the adapter
@@ -42,3 +49,6 @@ For each service you can setup following options:
   * or you can disable the notifications by choosing "no notifications" 
 * wait before sending
   * delay time in seconds before sending the notification using the selected notification type
+
+
+
