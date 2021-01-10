@@ -18,6 +18,6 @@ Depending on the adapter settings it will refresh theses data after sending an A
   * radiator valves
 
 ## Installation
-Change directory on your system to /opt/iobroker ind install the adapter using npm
+Change directory on your system to /opt/iobroker and install the adapter using npm
   * cd /opt/iobroker
   * npm install iobroker.netatmo-energy --production
