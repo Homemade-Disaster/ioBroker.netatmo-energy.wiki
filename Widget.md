@@ -5,6 +5,8 @@ Widget for VIS to show a complete valve. You have only to define the "SetTemp" -
 
 ### Design
 Change color and the corner design of the widget sections.
+
+### Temperature controller
 Customize following options of the implemented slider:
 * minimum value
 * maximum value
@@ -19,8 +21,9 @@ Customize following options of the implemented slider:
   * scroll - change the value during you change the slider position
 * Position and size of the slider
   * Place the slider where you want
-### Temperature controller
 
+
+* 
 ### Show temperatures
 
 ### Logo & API
