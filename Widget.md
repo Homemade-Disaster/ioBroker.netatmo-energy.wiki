@@ -6,13 +6,13 @@ Widget for VIS to show a complete valve. You have only to define the "SetTemp" -
 ### Common
 * SetTemp datapoint
   * SetTemp datapoint in the ioBroker objects. It is placed in the channel "settings" in each room of the homes structure
-* Position of the title 
+* Position of the title
 * Roomname
   * The default title is the name of the room out of the structure. You can type in a custom defined title. If you want you can use the parameter &room to include the default name in your description.
 * textcolor
 * fontname
 * fontsize
- 
+
 ### Design
 Possible settings are:
 * color of the top and bottom section of the widget
@@ -28,7 +28,7 @@ Customize following options of the implemented slider:
   * vertical
 * inverted
   * changes the minumum and maximum position of the slider
-* submitmethod 
+* submitmethod
   * stop - change value only at the end of changing the value by using the slider (recomended)
   * scroll - change the value during you change the slider position
 * Position and size of the slider
@@ -47,7 +47,7 @@ For each of these options you can define:
 * textcolor (default = white)
 * fontname
 * fontsize
- 
+
 ### Logo & API
 * Update API
   * define the applychanges trigger into this field. It will be automatically filled if you setup the main datapoint (SetTemp) - see above
@@ -69,7 +69,7 @@ For each of these options you can define:
 ### Warnings
 Possible warnings are:
 * reachable
-  * shows the default or custom defined icon with the defined size on the defined position if the room is NOT reachable 
+  * shows the default or custom defined icon with the defined size on the defined position if the room is NOT reachable
 * anticipating
   * shows the default or custom defined icon with the defined size on the defined position if the room is in the anticipating mode
 * window open
