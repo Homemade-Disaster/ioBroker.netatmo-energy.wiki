@@ -41,6 +41,10 @@ If an API request need Parameters you can find these in the channel "parameters"
 * refresh_structure
   * Create request homesdata and homestatus in sequence to refresh he whole netatmo homes structure
 
+### Update requests
+* setroomthermpoint     ... depending on the "setting" channel it sets the temperature of each room (immediately or by using the trigger "applychanges"). 
+* set_mode_to_home      ... In the channel "setting" you can use the button "set_mode_to_home" to set "home"-Mode for the valve.
+
 ### Status
 * running
   * Here you can see if a API Requests is running at the moment. You can use this information to trigger foreign processes.
