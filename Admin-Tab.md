@@ -20,11 +20,11 @@ Each card has a second side on which technically properties are displayed. You c
 
 ### Functions
 * Refresh
-<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_cards.png" alt="admintab_refresh_cards" width="25px"/>
+  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_cards.png" alt="admintab_refresh_cards" width="25px"/>
 
-This functionality makes a refresh of all cards. The system takes all stored data in the datapoints of the adapter and refreshes the cards on the admin tab. 
+  This functionality makes a refresh of all cards. The system takes all stored data in the datapoints of the adapter and refreshes the cards on the admin tab. 
 
 * API Refresh
-<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_api.png" alt="admintab_refresh_cards" width="25px"/>
+  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_api.png" alt="admintab_refresh_cards" width="25px"/>
 
-This functionality makes a refresh of all data using the netatmo-energy API. It creates a homesdata and a homestatus request. 
+  This functionality makes a refresh of all data using the netatmo-energy API. It creates a homesdata and a homestatus request. 
