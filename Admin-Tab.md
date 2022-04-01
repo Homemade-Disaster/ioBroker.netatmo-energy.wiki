@@ -19,6 +19,11 @@ From there you can refresh the view and request an API refresh.
 Each card has a second side on which technically properties are displayed. You can open this side by clicking the three dots in the bottom right corner.
 
 ### Functions
+* Close
+  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/close_message.png" alt="admintab_close_message" width="25px"/>
+
+  This functionality closes the actual displayed message on the admin tab.
+
 * Refresh
   <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_cards.png" alt="admintab_refresh_cards" width="25px"/>
 
