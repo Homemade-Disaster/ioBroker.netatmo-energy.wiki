@@ -51,5 +51,6 @@ For each service you can setup following options:
 * wait before sending
   * delay time in seconds before sending the notification using the selected notification type
 
-
-
+## Messages
+You can send messages depending on status changes of specific states. The messages can be defined by yourself.
+<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/messages_en.png" alt="messges" width="70%"/>
