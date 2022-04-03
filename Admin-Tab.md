@@ -24,10 +24,20 @@ Each card has a second side on which technically properties are displayed. You c
 
   This functionality closes the actual displayed message on the admin tab.
 
-* Refresh
-  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_cards.png" alt="admintab_refresh_cards" width="25px"/>
+* Save changes
+  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/save.png" alt="admintab_save" width="25px"/>
 
-  This functionality makes a refresh of all cards. The system takes all stored data in the datapoints of the adapter and refreshes the cards on the admin tab. 
+  This functionality transfers all changes from the valves to the cloud. The changes can be done by using the slider of each valve. 
+
+* Save changes
+  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/save.png" alt="admintab_save" width="25px"/>
+
+  This functionality transfers all changes from the valves to the cloud. The changes can be done by using the slider of each valve.
+
+* Home mode
+  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/home.png" alt="admintab_home" width="25px"/>
+
+  You can switch back to home mode of all rooms.
 
 * API Refresh
   <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_api.png" alt="admintab_refresh_cards" width="25px"/>
