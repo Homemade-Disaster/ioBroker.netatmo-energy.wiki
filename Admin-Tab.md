@@ -42,4 +42,4 @@ Each card has a second side on which technically properties are displayed. You c
 * Refresh
   <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_cards.png" alt="admintab_refresh_cards" width="25px"/>
 
-  This functionality refresh all card in the admin tab. 
+  This functionality refresh all cards in the admin tab. 
