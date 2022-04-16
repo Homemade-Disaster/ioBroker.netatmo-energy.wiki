@@ -12,7 +12,7 @@ From there you can refresh the view and request an API refresh.
 
   On the second page of the thermostat you can change the heating plan by open the dropdown menu in the bottom right corner of the card. In the dropdown menu you can choose a plan out of the existing plans of your netamo energy app.
 
-  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_dropdown_2nd_en.png" alt="admintab_thermostat_2nd" width="250px"/>
+  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_dropdown_en.png" alt="admintab_therm_dropdown" width="250px"/>
 
   * Valves
   
