@@ -11,7 +11,7 @@ Depending on the adapter settings it will refresh theses data after sending an A
 
 ## Reqirements
 * admin => 3
-* nodejs >= 12
+* nodejs >= 14
 * Netatmo-Account
 * Netatmo hardware
   * smart thermostat
