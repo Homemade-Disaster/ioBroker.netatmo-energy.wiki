@@ -4,8 +4,7 @@ Open the adapter configuration screen
 * Insert the necessary data from your Netatmo-Energy-APP
   * client-id 
   * client-secret-id
-  * username
-  * password
+  * authenticate your Netatmo APP using "Authenticate with Netatmo"
 * activate the notifications as an optional feature
 
 <img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/settings_login_en.png" alt="settingsLogin" width="70%"/>
