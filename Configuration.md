@@ -22,11 +22,11 @@ Choose optional features if you need.
 <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/settings_api_en.png" alt="settingsAPI" width="70%"/>
  
 ### Notifications
-As an option you can activate the notification assistant. Therefore you have to activate the option "Enable / disable notifications" in the "Logon information" menu and do the setup for the notification service in the menu "notifications". You can get informations, warnings and errors.
+As an option, you can activate the notification assistant. Therefore, you have to activate the option "Enable / disable notifications" in the "Logon information" menu and do the setup for the notification service in the menu "notifications". You can get information, warnings and errors.
 
 <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/notification_en.png" alt="notifications" width="70%"/>
 
-Following services are available.
+The following services are available.
 * Telegram
 * E-mail
 * Pushover
@@ -34,16 +34,16 @@ Following services are available.
 <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/notification_types_en.png" alt="notification_types" width="30%"/>
 
 Insert the necessary contact information for the chosen notification service.
-For each service you can setup following options:
+For each service, you can set up the following options:
 
 * Notification style
   * Short notifications
-    - get only short informations out of the adapter
+    - get only short information out of the adapter
   * Long notifications
-    - get short informations and also additional informations (if available) out of the adapter
+    - get short information and also additional information (if available) out of the adapter
 * message type
   * you can choose each combination of:
-    * informations
+    * information
     * warnings
     * errors
   * or you can disable the notifications by choosing "no notifications" 
