@@ -38,12 +38,12 @@ For each service, you can set up the following options:
 
 * Notification style
   * Short notifications
-    - get only short information out of the adapter
+    - get only short information's out of the adapter
   * Long notifications
-    - get short information and also additional information (if available) out of the adapter
+    - get short information's and also additional information's (if available) out of the adapter
 * message type
   * you can choose each combination of:
-    * information
+    * information's
     * warnings
     * errors
   * or you can disable the notifications by choosing "no notifications" 
