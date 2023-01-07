@@ -1,12 +1,12 @@
 ## Supported API requests
-The adapter supports all existing API requests from the netatmo energy API. Some of them will be called automatically during the adapter process. Some of them are only supported to execute it manually. If you use the request manually you can define optional parameters. These are placed in the request folder of each available API request.
+The adapter supports all existing API requests from the Netatmo Energy API. Some of them will be called automatically during the adapter process. Some of them are only supported to execute it manually. If you use the request manually, you can define optional parameters. These are placed in the request folder of each available API request.
  
 ### GET-API Requests
 * homesdata
   * Get the whole structure of your Netatmo energy environment and create the objects in the root directory of the adapter. The request will be executed by using the parameter NAPlug. 
 
 * homestatus
-  * Get the status and the technical informations of your valves assigned in your rooms. These informations will be placed in the assigned room during this process.
+  * Get the status and the technical information of your valves assigned in your rooms. This information will be placed in the assigned room during this process.
 
 * getroommeasure
   * Retrieve data history of a room. The response of this request will be stored in the "response" field.
@@ -20,34 +20,34 @@ The adapter supports all existing API requests from the netatmo energy API. Some
 
 * setthermmode
   * setthermmode_schedule
-    * Set the mode of your Netatmo Energy to schedule (default mode in netatmo cloud)
+    * Set the mode of your Netatmo Energy to schedule (default mode in Netatmo Cloud)
   * setthermmode_hq
     * Set the mode of your Netatmo Energy to hq (freeze mode)
   * setthermmode_away
     * Set the mode of your Netatmo Energy to away (away from home)
 
 * switchhomeschedule
-  * Set the schedule mode of all available schedule types. All possible combinations of the API request an its parameters are listed in channel switchhomeschedule as separate API requests. The possible setting are depending of your netatmo cloud settings.
+  * Set the schedule mode of all available schedule types. All possible combinations of the API request and its parameters are listed in channel switchhomeschedule as separate API requests. The possible setting are depends on your Netatmo Cloud settings.
 
 * synchomeschedule
   * Set the thermostat schedule of a home. To edit a particular schedule, you need to enter the schedule_id, if you don't specify one, the modification will be applied to the current schedule. Please specify the necessary parameters and send the request using synchomeschedule.
 
-If an API request need Parameters you can find these in the channel "parameters" in the corresponding API request channel.
+If an API request need Parameters, you can find these in the channel "parameters" in the corresponding API request channel.
 
 ### Trigger
 * applychanges
   * Transfer all manual changes of your valves to Netatmo Energy
     * Therefore you have to set the "SetTemp" datapoint and in the adapter configuration you have to disable the option "apply temperature immediately"
 * refresh_structure
-  * Create request homesdata and homestatus in sequence to refresh he whole netatmo homes structure
+  * Create request homesdata and homestatus in sequence to refresh the whole Netatmo homes structure
 
 ### Update requests
-* setroomthermpoint     ... depending on the "setting" channel it sets the temperature of each room (immediately or by using the trigger "applychanges"). 
+* setroomthermpoint     ... depending on the "setting" channel, it sets the temperature of each room (immediately or by using the trigger "applychanges"). 
 * set_mode_to_home      ... In the channel "setting" you can use the button "set_mode_to_home" to set "home"-Mode for the valve.
 
 ### Status
 * running
-  * Here you can see if a API Requests is running at the moment. You can use this information to trigger foreign processes.
+  * Here you can see if an API Requests is running at the moment. You can use this information to trigger foreign processes.
 
 ### Request structure
 <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/EnergyAPP_measure.png" alt="settingsLogin" width="80%"/><img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/EnergyAPP.png" alt="requests" width="80%"/>
