@@ -1,5 +1,5 @@
 ## Thermostat
-Widget for VIS to show a complete valve. You have only to define the "SetTemp" - datapoint. The widget will get all other informations dynamically out of the "rooms"-structure. You also get warnings as icons (signals).
+Widget for VIS to show a complete valve. You have only to define the "SetTemp" - datapoint. The widget will get all other information dynamically out of the "rooms"-structure. You also get warnings as icons (signals).
 
 <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/valve_widget_en.png" alt="widget" width="250px"/>
 
@@ -8,7 +8,7 @@ Widget for VIS to show a complete valve. You have only to define the "SetTemp" -
   * SetTemp datapoint in the ioBroker objects. It is placed in the channel "settings" in each room of the homes structure
 * Position of the title
 * Roomname
-  * The default title is the name of the room out of the structure. You can type in a custom defined title. If you want you can use the parameter &room to include the default name in your description.
+  * The default title is the name of the room out of the structure. You can type in a custom defined title. If you want, you can use the parameter &room to include the default name in your description.
 * textcolor
 * fontname
 * fontsize
@@ -27,21 +27,21 @@ Customize following options of the implemented slider:
   * horizontal
   * vertical
 * inverted
-  * changes the minumum and maximum position of the slider
+  * changes the minimum and maximum position of the slider
 * submitmethod
-  * stop - change value only at the end of changing the value by using the slider (recomended)
+  * stop - change value only at the end of changing the value by using the slider (recommended)
   * scroll - change the value during you change the slider position
 * Position and size of the slider
   * Place the slider where you want
 
 ### Show temperatures
-* Customize the temperature information block for the widget. Available informations are:
+* Customize the temperature information block for the widget. Available information are:
   * Target temperature
   * Actual temperature
   * Valve temperature
-For each of these options you can define:
+For each of these options, you can define:
 * Line number
-  * Position of the information in the block. If it is empty the information is hidden.
+  * Position of the information in the block. If it is empty, the information is hidden.
 * User defined description
 * Text behind each line (default = °C)
 * textcolor (default = white)
@@ -50,7 +50,7 @@ For each of these options you can define:
 
 ### Logo & API
 * Update API
-  * define the applychanges trigger into this field. It will be automatically filled if you setup the main datapoint (SetTemp) - see above
+  * define the applychanges trigger into this field. It will be automatically filled if you set up the main datapoint (SetTemp) - see above
   * executed manually by pressing the logo
 * Logo
   * Change the default Logo to your own
