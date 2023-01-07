@@ -1,5 +1,5 @@
 ## Thermostat
-Widget for VIS to show a complete valve. You have only to define the "SetTemp" - datapoint. The widget will get all other information dynamically out of the "rooms"-structure. You also get warnings as icons (signals).
+Widget for VIS to show a complete valve. You have only to define the "SetTemp" - datapoint. The widget will get all other information's dynamically out of the "rooms"-structure. You also get warnings as icons (signals).
 
 <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/valve_widget_en.png" alt="widget" width="250px"/>
 
@@ -35,7 +35,7 @@ Customize following options of the implemented slider:
   * Place the slider where you want
 
 ### Show temperatures
-* Customize the temperature information block for the widget. Available information are:
+* Customize the temperature information block for the widget. Available information's are:
   * Target temperature
   * Actual temperature
   * Valve temperature
