@@ -6,7 +6,7 @@ The adapter supports all existing API requests from the Netatmo Energy API. Some
   * Get the whole structure of your Netatmo energy environment and create the objects in the root directory of the adapter. The request will be executed by using the parameter NAPlug. 
 
 * homestatus
-  * Get the status and the technical information of your valves assigned in your rooms. This information will be placed in the assigned room during this process.
+  * Get the status and the technical information's of your valves assigned in your rooms. This information's will be placed in the assigned room during this process.
 
 * getroommeasure
   * Retrieve data history of a room. The response of this request will be stored in the "response" field.
@@ -47,7 +47,7 @@ If an API request need Parameters, you can find these in the channel "parameters
 
 ### Status
 * running
-  * Here you can see if an API Requests is running at the moment. You can use this information to trigger foreign processes.
+  * Here you can see if an API Requests is running at the moment. You can use this information's to trigger foreign processes.
 
 ### Request structure
 <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/EnergyAPP_measure.png" alt="settingsLogin" width="80%"/><img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/EnergyAPP.png" alt="requests" width="80%"/>
