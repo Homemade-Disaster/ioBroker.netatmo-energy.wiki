@@ -48,6 +48,8 @@ For each service, you can set up the following options:
     * errors
   * or you can disable the notifications by choosing "no notifications" 
 
+It is possible to test the connection to the notification service by pressing the button "SEND TEST NOTIFICATION". You have to save all notification configurations before you can use this function.
+
 ### Messages
 You can send messages depending on status changes of specific states. The messages can be defined by yourself.
 <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/messages_en.png" alt="messges" width="70%"/>
