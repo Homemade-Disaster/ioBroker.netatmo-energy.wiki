@@ -31,6 +31,7 @@ The following services are available.
 * E-mail
 * Pushover
 * WhatsApp
+* Signal
 <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/notification_types_en.png" alt="notification_types" width="30%"/>
 
 Insert the necessary contact information for the chosen notification service.
