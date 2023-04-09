@@ -10,8 +10,8 @@ It will automatically be built up the whole homes-structure, and also the actual
 Depending on the adapter settings, it will refresh these data after sending an API setthermmode request or an API setroomthermpoint request.
 
 ## Requirements
-* admin => 3
-* nodejs >= 14
+* admin >= 3
+* nodejs >= 14 (18 = recommended)
 * Netatmo-Account
 * Netatmo hardware
   * smart thermostat
