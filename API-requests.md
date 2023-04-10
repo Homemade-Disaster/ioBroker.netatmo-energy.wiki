@@ -48,6 +48,9 @@ If an API request need Parameters, you can find these in the channel "parameters
 * setroomthermpoint     ... depending on the "setting" channel, it sets the temperature of each room (immediately or by using the trigger "applychanges"). 
 * set_mode_to_home      ... In the channel "setting" you can use the button "set_mode_to_home" to set "home"-Mode for the valve.
 
+### Messages
+* message_text          ... all messages are transferred to this datapoint
+
 ### Status
 * running
   * Here you can see if an API Requests is running at the moment. You can use this information's to trigger foreign processes.
