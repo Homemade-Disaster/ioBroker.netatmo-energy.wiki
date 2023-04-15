@@ -18,7 +18,7 @@ From there, you can refresh the view and request an API refresh.
   
   <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_valve_en.png" alt="admintab_valve" width="250px"/> <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_valve_2nd_en.png" alt="admintab_valve_2nd" width="250px"/>
 
-  On the second page of the valve, it is possible to set the home mode, if the valve is not in mode "schedule".
+  On the second page of each valve, it is possible to set the home mode, if it is not in mode "schedule".
 
   * Plug
   
