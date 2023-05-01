@@ -6,6 +6,8 @@ Open the adapter configuration screen
   * client-secret-id
   * authenticate your Netatmo APP using "Authenticate with Netatmo".
 * activate the notifications as an optional feature
+* activate the sensor actions as an optional feature
+
 
 <img src="https://raw.githubusercontent.com/Homemade-Disaster/ioBroker.netatmo-energy/master/docs/img/settings_login_en.png" alt="settingsLogin" width="70%"/>
 
