@@ -55,7 +55,8 @@ It is possible to test the connection to the notification service by pressing th
 
 ### Messages
 You can send messages depending on status changes of specific states. The messages can be defined by yourself.
-<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/messages_en.png" alt="messges" width="70%"/>
+
+![Messages](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/messages_en.png)
 
 ### Sensor actions
 In the table, you can react to the "window_open" attribute per room. The status of the respective window sensors can trigger an action when changing, which is to be entered here. It is possible to select all sensors, which are boolean. This means that external sensors can also be integrated.
