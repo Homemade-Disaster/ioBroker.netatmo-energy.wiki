@@ -20,7 +20,7 @@ Choose optional features if you need.
   * permanent refresh of the API data in seconds 
     * 0 = deactivate the permanent refresh
 
-<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/settings_api_en.png" alt="settingsAPI" width="70%"/>
+![Settings](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/settings_api_en.png)
  
 ### Notifications
 As an option, you can activate the notification assistant. Therefore, you have to activate the option "Enable / disable notifications" in the "Logon information" menu and do the setup for the notification service in the menu "notifications". You can get information, warnings and errors.
