@@ -2,17 +2,19 @@
 On the Admin-Tab you can see all thermostats, plugs and valves from your Netatmo Energy instance. 
 From there, you can refresh the view and request an API refresh.
 
-<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_en.png" alt="admintab"/>
+![Admin](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_en.png)
 
 ### Cards
 * There are three different card types available
   * Thermostat
   
-  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_en.png" alt="admintab_thermostat" width="250px"/> <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_2nd_en.png" alt="admintab_thermostat_2nd" width="250px"/>
+![AdminTherm1](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_en.png)
+![AdminTherm2](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_2nd_en.png)
 
   On the second page of the thermostat, you can change the heating plan by open the dropdown menu in the bottom right corner of the card. In the dropdown menu, you can choose a plan out of the existing plans of your Netatmo Energy APP. There is also an option to change the thermostat mode by using the second dropdown menu in the footer of the second page of the thermostat card.
 
-  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_dropdown_en.png" alt="admintab_therm_dropdown" width="250px"/> <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_dropdown_thermmode_en.png" alt="admintab_therm_dropdown_thermmode" width="250px"/>
+![AdminThermDD1](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_dropdown_en.png)
+![AdminThermDD2](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/admintab_therm_dropdown_thermmode_en.png)
 
   * Valves
   
@@ -28,26 +30,27 @@ Each card has a second side on which technically properties are displayed. You c
 
 ### Functions
 * Close
-  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/close_message.png" alt="admintab_close_message" width="25px"/>
+
+![Close](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/close_message.png)
 
   This functionality closes the actual displayed message on the admin tab.
 
 * Save changes
-  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/save.png" alt="admintab_save" width="25px"/>
+![Save](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/save.png)
 
   This functionality transfers all changes from the valves to the cloud. The changes can be done by using the slider of each valve. 
 
 * Home mode
-  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/home.png" alt="admintab_home" width="25px"/>
+![Home](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/home.png)
 
   You can switch back to home mode of all rooms.
 
 * API Refresh
-  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_api.png" alt="admintab_refresh_cards" width="25px"/>
+![Refresh](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_api.png)
 
   This functionality makes a refresh of all data using the Netatmo Energy API. It creates a homesdata and a homestatus request. 
 
 * Refresh
-  <img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_cards.png" alt="admintab_refresh_cards" width="25px"/>
+![Refresh2](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/refresh_cards.png)
 
   This functionality refresh all cards in the admin tab. 
