@@ -25,7 +25,7 @@ Choose optional features if you need.
 ### Notifications
 As an option, you can activate the notification assistant. Therefore, you have to activate the option "Enable / disable notifications" in the "Logon information" menu and do the setup for the notification service in the menu "notifications". You can get information, warnings and errors.
 
-<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/notification_en.png" alt="notifications" width="70%"/>
+![Notification](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/notification_en.png)
 
 The following services are available.
 * Telegram
@@ -33,7 +33,8 @@ The following services are available.
 * Pushover
 * WhatsApp
 * Signal
-<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/notification_types_en.png" alt="notification_types" width="30%"/>
+
+![NotificationTypes](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/notification_types_en.png)
 
 Insert the necessary contact information for the chosen notification service.
 For each service, you can set up the following options:
@@ -72,4 +73,4 @@ The following actions can be triggered:
 
 The temperature of a valve can thus be set when opening or closing a window/door. By entering a delay time (in seconds), the stored action is executed with a delay. If the triggering sensor is changed again within the delay time, the pending actions are not carried out.
 
-<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/sensors_en.png" alt="sensors" width="70%"/>
+![Sensors](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/sensors_en.png)
