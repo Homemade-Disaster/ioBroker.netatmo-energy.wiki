@@ -1,7 +1,9 @@
-## Supported API requests
+# Supported API requests
+
 The adapter supports all existing API requests from the Netatmo Energy API. Some of them will be called automatically during the adapter process. Some of them are only supported to execute it manually. If you use the request manually, you can define optional parameters. These are placed in the request folder of each available API request.
  
-### GET-API Requests
+## GET-API Requests
+
 * homesdata
   * Get the whole structure of your Netatmo energy environment and create the objects in the root directory of the adapter. The request will be executed by using the parameter NAPlug. 
 
@@ -14,7 +16,7 @@ The adapter supports all existing API requests from the Netatmo Energy API. Some
 * getmeasure
   * Retrieve boiler historical data. The response of this request will be stored in the "response" field.
 
-### SET-API Requests
+## SET-API Requests
 * setroomthermpoint
   * Sets the temperature of the desired room. This request will be executed automatically (depending on adapter settings), or it will be executed by using the "trigger" option (see below)
 
@@ -37,23 +39,26 @@ The adapter supports all existing API requests from the Netatmo Energy API. Some
 
 If an API request need Parameters, you can find these in the channel "parameters" in the corresponding API request channel.
 
-### Trigger
+## Trigger
 * applychanges
   * Transfer all manual changes of your valves to Netatmo Energy
     * Therefore you have to set the "SetTemp" datapoint and in the adapter configuration you have to disable the option "apply temperature immediately"
 * refresh_structure
   * Create request homesdata and homestatus in sequence to refresh the whole Netatmo homes structure
 
-### Update requests
+## Update requests
 * setroomthermpoint     ... depending on the "setting" channel, it sets the temperature of each room (immediately or by using the trigger "applychanges"). 
 * set_mode_to_home      ... In the channel "setting" you can use the button "set_mode_to_home" to set "home"-Mode for the valve.
 
-### Messages
+## Messages
+
 * message_text          ... all messages are transferred to this datapoint
 
-### Status
+## Status
+
 * running
   * Here you can see if an API Requests is running at the moment. You can use this information's to trigger foreign processes.
 
-### Request structure
-<img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/EnergyAPP_measure.png" alt="settingsLogin" width="80%"/><img src="https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/EnergyAPP.png" alt="requests" width="80%"/>
+## Request structure
+![EnergyAPPMeasure1](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/EnergyAPP_measure.png)
+![EnergyAPPMeasure2](https://github.com/Homemade-Disaster/ioBroker.netatmo-energy/raw/master/docs/img/EnergyAPP.png)
